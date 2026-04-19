@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 34px; font-weight: 700; fill: #14213d; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; fill: #475569; }
+      .entity { fill: #ffffff; stroke: #1d3557; stroke-width: 3; rx: 18; ry: 18; }
+      .entityHeader { fill: #1d3557; rx: 18; ry: 18; }
+      .entityTitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #ffffff; }
+      .attr { font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; fill: #1e293b; }
+      .pk { font-weight: 700; }
+      .line { stroke: #334155; stroke-width: 3.5; fill: none; }
+      .card { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #204ecf; }
+      .noteBox { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; ry: 14; }
+      .note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1200"/>
+  <text x="900" y="70" text-anchor="middle" class="title">ENTITY RELATIONSHIP DIAGRAM</text>
+  <text x="900" y="104" text-anchor="middle" class="subtitle">School Management System - Core Administrative Relationships</text>
+
+  <!-- Admin -->
+  <rect x="90" y="180" width="310" height="170" class="entity"/>
+  <rect x="90" y="180" width="310" height="52" class="entityHeader"/>
+  <text x="245" y="214" text-anchor="middle" class="entityTitle">ADMIN</text>
+  <text x="120" y="270" class="attr pk">PK  admin_id</text>
+  <text x="120" y="302" class="attr">admin_name</text>
+  <text x="120" y="334" class="attr">email</text>
+
+  <!-- Student -->
+  <rect x="560" y="80" width="310" height="190" class="entity"/>
+  <rect x="560" y="80" width="310" height="52" class="entityHeader"/>
+  <text x="715" y="114" text-anchor="middle" class="entityTitle">STUDENT</text>
+  <text x="590" y="170" class="attr pk">PK  student_id</text>
+  <text x="590" y="202" class="attr">student_name</text>
+  <text x="590" y="234" class="attr">class_id</text>
+  <text x="590" y="266" class="attr">admin_id (FK)</text>
+
+  <!-- Teacher -->
+  <rect x="560" y="320" width="310" height="190" class="entity"/>
+  <rect x="560" y="320" width="310" height="52" class="entityHeader"/>
+  <text x="715" y="354" text-anchor="middle" class="entityTitle">TEACHER</text>
+  <text x="590" y="410" class="attr pk">PK  teacher_id</text>
+  <text x="590" y="442" class="attr">teacher_name</text>
+  <text x="590" y="474" class="attr">subject</text>
+  <text x="590" y="506" class="attr">admin_id (FK)</text>
+
+  <!-- Staff -->
+  <rect x="560" y="560" width="310" height="190" class="entity"/>
+  <rect x="560" y="560" width="310" height="52" class="entityHeader"/>
+  <text x="715" y="594" text-anchor="middle" class="entityTitle">STAFF</text>
+  <text x="590" y="650" class="attr pk">PK  staff_id</text>
+  <text x="590" y="682" class="attr">staff_name</text>
+  <text x="590" y="714" class="attr">designation</text>
+  <text x="590" y="746" class="attr">admin_id (FK)</text>
+
+  <!-- Fee -->
+  <rect x="1080" y="60" width="310" height="185" class="entity"/>
+  <rect x="1080" y="60" width="310" height="52" class="entityHeader"/>
+  <text x="1235" y="94" text-anchor="middle" class="entityTitle">FEE_RECORD</text>
+  <text x="1110" y="150" class="attr pk">PK  fee_id</text>
+  <text x="1110" y="182" class="attr">student_id (FK)</text>
+  <text x="1110" y="214" class="attr">amount</text>
+  <text x="1110" y="246" class="attr">fee_date</text>
+
+  <!-- Class -->
+  <rect x="1080" y="330" width="310" height="170" class="entity"/>
+  <rect x="1080" y="330" width="310" height="52" class="entityHeader"/>
+  <text x="1235" y="364" text-anchor="middle" class="entityTitle">CLASS</text>
+  <text x="1110" y="420" class="attr pk">PK  class_id</text>
+  <text x="1110" y="452" class="attr">class_name</text>
+  <text x="1110" y="484" class="attr">section</text>
+
+  <!-- Attendance -->
+  <rect x="1450" y="330" width="310" height="185" class="entity"/>
+  <rect x="1450" y="330" width="310" height="52" class="entityHeader"/>
+  <text x="1605" y="364" text-anchor="middle" class="entityTitle">ATTENDANCE</text>
+  <text x="1480" y="420" class="attr pk">PK  attendance_id</text>
+  <text x="1480" y="452" class="attr">class_id (FK)</text>
+  <text x="1480" y="484" class="attr">student_id (FK)</text>
+  <text x="1480" y="516" class="attr">attendance_date</text>
+
+  <!-- Teacher Salary -->
+  <rect x="1080" y="590" width="310" height="185" class="entity"/>
+  <rect x="1080" y="590" width="310" height="52" class="entityHeader"/>
+  <text x="1235" y="624" text-anchor="middle" class="entityTitle">TEACHER_SALARY</text>
+  <text x="1110" y="680" class="attr pk">PK  teacher_salary_id</text>
+  <text x="1110" y="712" class="attr">teacher_id (FK)</text>
+  <text x="1110" y="744" class="attr">salary_amount</text>
+  <text x="1110" y="776" class="attr">salary_month</text>
+
+  <!-- Staff Salary -->
+  <rect x="1450" y="590" width="310" height="185" class="entity"/>
+  <rect x="1450" y="590" width="310" height="52" class="entityHeader"/>
+  <text x="1605" y="624" text-anchor="middle" class="entityTitle">STAFF_SALARY</text>
+  <text x="1480" y="680" class="attr pk">PK  staff_salary_id</text>
+  <text x="1480" y="712" class="attr">staff_id (FK)</text>
+  <text x="1480" y="744" class="attr">salary_amount</text>
+  <text x="1480" y="776" class="attr">salary_month</text>
+
+  <!-- Relationship lines -->
+  <line x1="400" y1="235" x2="560" y2="175" class="line"/>
+  <text x="470" y="180" class="card">1</text>
+  <text x="530" y="158" class="card">N</text>
+
+  <line x1="400" y1="265" x2="560" y2="415" class="line"/>
+  <text x="465" y="300" class="card">1</text>
+  <text x="525" y="388" class="card">N</text>
+
+  <line x1="400" y1="295" x2="560" y2="655" class="line"/>
+  <text x="455" y="430" class="card">1</text>
+  <text x="525" y="625" class="card">N</text>
+
+  <line x1="870" y1="175" x2="1080" y2="152" class="line"/>
+  <text x="945" y="160" class="card">1</text>
+  <text x="1035" y="147" class="card">N</text>
+
+  <line x1="1390" y1="415" x2="1450" y2="415" class="line"/>
+  <text x="1408" y="402" class="card">1</text>
+  <text x="1428" y="402" class="card">N</text>
+
+  <line x1="870" y1="415" x2="1080" y2="682" class="line"/>
+  <text x="940" y="500" class="card">1</text>
+  <text x="1035" y="645" class="card">N</text>
+
+  <line x1="870" y1="655" x2="1450" y2="682" class="line"/>
+  <text x="950" y="645" class="card">1</text>
+  <text x="1410" y="670" class="card">N</text>
+
+  <!-- Notes -->
+  <rect x="95" y="900" width="1610" height="210" class="noteBox"/>
+  <text x="130" y="950" class="note">Relationship Summary:</text>
+  <text x="130" y="990" class="note">1. One Admin can register many Students.</text>
+  <text x="130" y="1025" class="note">2. One Admin can register many Teachers.</text>
+  <text x="130" y="1060" class="note">3. One Admin can register many Staff Members.</text>
+  <text x="820" y="990" class="note">4. One Student can have many Fee Records.</text>
+  <text x="820" y="1025" class="note">5. One Class can have many Attendance Records.</text>
+  <text x="820" y="1060" class="note">6. One Teacher can have many Salary Records.</text>
+  <text x="820" y="1095" class="note">7. One Staff Member can have many Salary Records.</text>
+</svg>

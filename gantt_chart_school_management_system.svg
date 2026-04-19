@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1320" viewBox="0 0 1800 1320">
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 34px; font-weight: 700; fill: #14213d; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; fill: #4a5568; }
+      .head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #ffffff; }
+      .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: 600; fill: #1e293b; }
+      .small { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; fill: #475569; }
+      .tiny { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; fill: #64748b; }
+      .gridHead { fill: #14213d; }
+      .leftHead { fill: #1d3557; }
+      .gridAlt { fill: #eef2f7; }
+      .gridWhite { fill: #ffffff; }
+      .gridLine { stroke: #cbd5e1; stroke-width: 1.5; }
+      .outer { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 16; ry: 16; }
+      .barBlue { fill: #204ecf; rx: 12; ry: 12; }
+      .barSlate { fill: #355070; rx: 12; ry: 12; }
+      .barTeal { fill: #0f766e; rx: 12; ry: 12; }
+      .barGold { fill: #b7791f; rx: 12; ry: 12; }
+      .barRose { fill: #be185d; rx: 12; ry: 12; }
+      .barIndigo { fill: #4f46e5; rx: 12; ry: 12; }
+      .legendBox { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; ry: 14; }
+      .foot { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; fill: #1e293b; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1320"/>
+
+  <text x="900" y="70" text-anchor="middle" class="title">GANTT CHART - SCHOOL MANAGEMENT SYSTEM</text>
+  <text x="900" y="104" text-anchor="middle" class="subtitle">Project Development Schedule for PHP + MySQL Based Web Application</text>
+
+  <rect x="80" y="150" width="1640" height="1030" class="outer"/>
+
+  <rect x="100" y="190" width="420" height="90" class="leftHead"/>
+  <text x="310" y="245" text-anchor="middle" class="head">PROJECT ACTIVITIES</text>
+
+  <rect x="520" y="190" width="200" height="90" class="gridHead"/>
+  <text x="620" y="245" text-anchor="middle" class="head">ACTIVITY CODE</text>
+
+  <rect x="720" y="190" width="920" height="90" class="gridHead"/>
+  <text x="1180" y="225" text-anchor="middle" class="head">PROJECT WEEKS</text>
+
+  <rect x="720" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="835" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="950" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="1065" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="1180" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="1295" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="1410" y="235" width="115" height="45" class="gridHead"/>
+  <rect x="1525" y="235" width="115" height="45" class="gridHead"/>
+
+  <text x="777" y="264" text-anchor="middle" class="head">WEEK 1</text>
+  <text x="892" y="264" text-anchor="middle" class="head">WEEK 2</text>
+  <text x="1007" y="264" text-anchor="middle" class="head">WEEK 3</text>
+  <text x="1122" y="264" text-anchor="middle" class="head">WEEK 4</text>
+  <text x="1237" y="264" text-anchor="middle" class="head">WEEK 5</text>
+  <text x="1352" y="264" text-anchor="middle" class="head">WEEK 6</text>
+  <text x="1467" y="264" text-anchor="middle" class="head">WEEK 7</text>
+  <text x="1582" y="264" text-anchor="middle" class="head">WEEK 8</text>
+
+  <rect x="100" y="280" width="1540" height="86" class="gridWhite"/>
+  <rect x="100" y="366" width="1540" height="86" class="gridAlt"/>
+  <rect x="100" y="452" width="1540" height="86" class="gridWhite"/>
+  <rect x="100" y="538" width="1540" height="86" class="gridAlt"/>
+  <rect x="100" y="624" width="1540" height="86" class="gridWhite"/>
+  <rect x="100" y="710" width="1540" height="86" class="gridAlt"/>
+  <rect x="100" y="796" width="1540" height="86" class="gridWhite"/>
+  <rect x="100" y="882" width="1540" height="86" class="gridAlt"/>
+  <rect x="100" y="968" width="1540" height="86" class="gridWhite"/>
+
+  <line x1="520" y1="190" x2="520" y2="1054" class="gridLine"/>
+  <line x1="720" y1="190" x2="720" y2="1054" class="gridLine"/>
+  <line x1="835" y1="235" x2="835" y2="1054" class="gridLine"/>
+  <line x1="950" y1="235" x2="950" y2="1054" class="gridLine"/>
+  <line x1="1065" y1="235" x2="1065" y2="1054" class="gridLine"/>
+  <line x1="1180" y1="235" x2="1180" y2="1054" class="gridLine"/>
+  <line x1="1295" y1="235" x2="1295" y2="1054" class="gridLine"/>
+  <line x1="1410" y1="235" x2="1410" y2="1054" class="gridLine"/>
+  <line x1="1525" y1="235" x2="1525" y2="1054" class="gridLine"/>
+  <line x1="1640" y1="190" x2="1640" y2="1054" class="gridLine"/>
+
+  <line x1="100" y1="280" x2="1640" y2="280" class="gridLine"/>
+  <line x1="100" y1="366" x2="1640" y2="366" class="gridLine"/>
+  <line x1="100" y1="452" x2="1640" y2="452" class="gridLine"/>
+  <line x1="100" y1="538" x2="1640" y2="538" class="gridLine"/>
+  <line x1="100" y1="624" x2="1640" y2="624" class="gridLine"/>
+  <line x1="100" y1="710" x2="1640" y2="710" class="gridLine"/>
+  <line x1="100" y1="796" x2="1640" y2="796" class="gridLine"/>
+  <line x1="100" y1="882" x2="1640" y2="882" class="gridLine"/>
+  <line x1="100" y1="968" x2="1640" y2="968" class="gridLine"/>
+  <line x1="100" y1="1054" x2="1640" y2="1054" class="gridLine"/>
+
+  <text x="130" y="332" class="label">Requirement Analysis</text>
+  <text x="130" y="418" class="label">System Analysis</text>
+  <text x="130" y="504" class="label">Database Design</text>
+  <text x="130" y="590" class="label">Interface Design</text>
+  <text x="130" y="676" class="label">Backend Development</text>
+  <text x="130" y="762" class="label">Module Integration</text>
+  <text x="130" y="848" class="label">Testing and Debugging</text>
+  <text x="130" y="934" class="label">Documentation</text>
+  <text x="130" y="1020" class="label">Final Submission</text>
+
+  <text x="620" y="332" text-anchor="middle" class="label">A</text>
+  <text x="620" y="418" text-anchor="middle" class="label">B</text>
+  <text x="620" y="504" text-anchor="middle" class="label">C</text>
+  <text x="620" y="590" text-anchor="middle" class="label">D</text>
+  <text x="620" y="676" text-anchor="middle" class="label">E</text>
+  <text x="620" y="762" text-anchor="middle" class="label">F</text>
+  <text x="620" y="848" text-anchor="middle" class="label">G</text>
+  <text x="620" y="934" text-anchor="middle" class="label">H</text>
+  <text x="620" y="1020" text-anchor="middle" class="label">I</text>
+
+  <rect x="732" y="304" width="91" height="38" class="barBlue"/>
+  <rect x="847" y="390" width="91" height="38" class="barSlate"/>
+  <rect x="962" y="476" width="91" height="38" class="barTeal"/>
+  <rect x="1077" y="562" width="206" height="38" class="barGold"/>
+  <rect x="1192" y="648" width="321" height="38" class="barBlue"/>
+  <rect x="1307" y="734" width="206" height="38" class="barIndigo"/>
+  <rect x="1422" y="820" width="206" height="38" class="barRose"/>
+  <rect x="1537" y="906" width="91" height="38" class="barSlate"/>
+  <rect x="1537" y="992" width="91" height="38" class="barTeal"/>
+
+  <rect x="110" y="1100" width="1530" height="60" class="legendBox"/>
+  <rect x="145" y="1115" width="42" height="22" class="barBlue"/>
+  <text x="205" y="1132" class="small">Core development phase</text>
+  <rect x="455" y="1115" width="42" height="22" class="barGold"/>
+  <text x="515" y="1132" class="small">Design phase</text>
+  <rect x="715" y="1115" width="42" height="22" class="barRose"/>
+  <text x="775" y="1132" class="small">Verification phase</text>
+  <rect x="1035" y="1115" width="42" height="22" class="barTeal"/>
+  <text x="1095" y="1132" class="small">Finalization phase</text>
+  <rect x="1325" y="1115" width="42" height="22" class="barSlate"/>
+  <text x="1385" y="1132" class="small">Analysis / documentation phase</text>
+
+  <text x="110" y="1230" class="foot">Schedule Summary: The School Management System project is planned across 8 weeks from analysis to final submission.</text>
+  <text x="110" y="1262" class="tiny">Technology Stack: PHP, MySQL, HTML, CSS, JavaScript | Diagram Type: Professional Gantt Chart | Project Scope: Multi-role academic management system</text>
+</svg>
